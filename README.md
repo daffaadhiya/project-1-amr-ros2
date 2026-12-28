@@ -81,7 +81,7 @@ sudo apt install ros-$ROS_DISTRO-ros-gz ros-$ROS_DISTRO-cv-bridge ros-$ROS_DISTR
 
 ### 2. Unduh dan build
 ```bash
-git clone https://github.com/USERNAME/NAMA-REPO.git ~/project_1
+git clone https://github.com/daffaadhiya/project-1-amr-ros2.git ~/project_1
 cd ~/project_1
 colcon build --symlink-install
 source install/setup.bash
